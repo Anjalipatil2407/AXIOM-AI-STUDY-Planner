@@ -22,11 +22,9 @@ It helps students plan weekly studies, revise topics, and test knowledge using q
 4. Quizzes help in self-evaluation
 5. Progress is tracked
 
-## 🔹 Screenshots
-(Add screenshots here)
 
 ## 🔹 Demo / App Link
-(Add Google AI Studio app link here)
+https://ai.studio/apps/drive/12Gv34q31xiLTaaVcK6rd13rz6wz6We-r
 
 ## 🔹 Use Case
 - Engineering students
